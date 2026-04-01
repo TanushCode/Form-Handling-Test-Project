@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: rgb(84, 77, 2);
+  color: #1f2937;
+}
+
+.container {
+  width: min(100%, 900px);
+  margin: 0 auto;
+  padding: 40px 20px 56px;
+}
+
+.college-header,
+.form-card {
+  background:linear-gradient(135deg, #ffffff 0%, #737104 50%, #ffd504 100%);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 12px 30px rgba(23, 23, 23, 0.644);
+}
+
+.college-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.college-header h1 {
+  margin: 0 0 12px;
+  font-size: 1.7rem;
+}
+
+.college-header p {
+  margin: 6px 0;
+}
+
+.form-card h2 {
+  margin-top: 0;
+}
+
+form {
+  display: grid;
+  gap: 14px;
+}
+
+label {
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #a9b10ce4;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+button {
+  justify-self: start;
+  margin-top: 6px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #c4da04 0%, #ab7a07 50%, #6c6a05 100%);
+  color: rgb(0, 0, 0);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 20px 14px 40px;
+  }
+
+  .college-header,
+  .form-card {
+    padding: 20px;
+  }
+
+  .college-header h1 {
+    font-size: 1.35rem;
+  }
+}
